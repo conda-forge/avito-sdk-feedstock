@@ -1,5 +1,5 @@
 context:
-  version: "0.4.6"
+  version: "0.4.8"
 
 package:
   name: avito-sdk
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/avito-sdk/avito_sdk-${{ version }}.tar.gz
-  sha256: d44092babeea1d082b8d229455a5e71f7948aea94938db5bfdc3c156292b8096
+  sha256: 8c880b756df1d8dd2a207d4f9c26899f3217750b154b4c87d54fb533a3be53b7
 
 build:
   number: 0
