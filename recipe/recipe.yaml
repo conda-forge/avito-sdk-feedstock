@@ -29,6 +29,7 @@ requirements:
     - python >=${{ python_min }}
     - beautifulsoup4 >=4.10.0
     - openpyxl >=3.0.0
+    - pysocks >=1.7.1
     - requests >=2.28.0
 
 tests:
@@ -38,20 +39,24 @@ tests:
         - "*"
       imports:
         - avito_sdk
+        - avito_sdk.client
+        - avito_sdk.telegram
         - avito_sdk.mcp_server
       pip_check: true
   - script:
       - avito-sdk --help
       - avito --help
+      - avito-parser --help
       - avito-mcp --help
 
 about:
-  homepage: https://github.com/eminsk/avito-sdk
+  homepage: https://eminsk.github.io/#avito-sdk
   summary: High-performance headless Avito scraping and data extraction SDK
   description: |
     avito-sdk is an autonomous, lightweight Python library and SDK for Avito
-    with real-time price change tracking, full parameter extraction («О помещении»,
-    авто, электроника), seller name extraction, and native async support.
+    with two-stage sniping, split blacklists, real-time price tracking,
+    ProxyPool failover, full parameter extraction, Telegram bot/alerts,
+    native async support, CLI, and MCP server integration.
   license: MIT
   license_file: LICENSE
   repository: https://github.com/eminsk/avito-sdk
